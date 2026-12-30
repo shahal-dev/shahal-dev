@@ -28,24 +28,26 @@ END
 
 | Target | Notes | Instrument |
 | :-- | :-- | :-- |
-| [RGC](https://github.com/cassaiub/rgc) | Sorts radio galaxies by shape, after looking at 20,000 of them with no labels. [Paper](https://doi.org/10.1051/0004-6361/202557828) | PyTorch, e2cnn |
-| [temp_mimic](https://github.com/shahal-dev/temp_mimic) | How hot is the gas in a galaxy cluster? | Python, CIAO, Chandra |
-| [Starpin](https://starpin-app.vercel.app) | Where will the Milky Way be when I get there? Free. [Code](https://github.com/shahal-dev/planner) | JavaScript, MapLibre |
-| [Yearline](https://myyearline.vercel.app) | Your year of Google Timeline, as a short film. [Code](https://github.com/shahal-dev/yearline) | TypeScript, MapLibre |
-| [Sequator on a Mac](https://github.com/shahal-dev/one_click_seq_install_mac) | The star stacker is Windows only. Now it isn't. | Bash, Wine |
-| [wifi-ids](https://github.com/shahal-dev/wifi-ids) | Spots 13 kinds of Wi-Fi attack | PyTorch, XGBoost |
-| [Nuptial Link](https://github.com/shahal-dev/BibahoBondhon) | Getting married on a blockchain | Next.js, Solana |
-| [Discover Bangladesh](https://github.com/shahal-dev/discoverbd) | Routes people really took, and what they paid | Next.js, PostgreSQL |
-| [RateMyIUB](https://github.com/shahal-dev/RateMyIUB) | Which section should I take? | React, Express |
-
-On the workbench: a 2.5 m observatory dome that a local workshop can build.
+| **RGC** | Teaching a neural network to sort radio galaxies by shape. It looked at 20,000 of them with no labels first. | PyTorch, e2cnn |
+| **MIMIC** | How hot is the gas in a galaxy cluster? Temperature maps from X-ray data. | Chandra, CIAO, Python |
+| **CRITO** | One place to run telescopes from, so nobody has to stay up all night. | INDI, Alpaca |
+| **Cluster evolution** | What happens to a galaxy cluster while it settles down, watched in a simulation. | IllustrisTNG, Python |
+| **TART** | Bangladesh's first radio telescope. I was on the team that built it. | 24 antennas, CASA |
+| **Observatory dome** | A 2.5 m dome that a local workshop can build. | Steel |
 
 <details>
-<summary>More targets</summary>
+<summary>Other projects</summary>
 
-- [mimic_cli](https://github.com/shahal-dev/mimic_cli), ClusterPyXT without the GUI
+- [Starpin](https://starpin-app.vercel.app), a free planner for Sun, Moon and Milky Way photos ([code](https://github.com/shahal-dev/planner))
+- [Yearline](https://myyearline.vercel.app), your year of Google Timeline as a short film ([code](https://github.com/shahal-dev/yearline))
+- [Sequator on a Mac](https://github.com/shahal-dev/one_click_seq_install_mac), a one-line installer for the Windows star stacker
+- [wifi-ids](https://github.com/shahal-dev/wifi-ids), spots 13 kinds of Wi-Fi attack
+- [Nuptial Link](https://github.com/shahal-dev/BibahoBondhon), getting married on a blockchain
+- [Discover Bangladesh](https://github.com/shahal-dev/discoverbd), routes people really took and what they paid
+- [RateMyIUB](https://github.com/shahal-dev/RateMyIUB), course and faculty reviews
 - [i-Instructor](https://github.com/shahal-dev/i-Instructor), live help from other students
 - [COLOCAL](https://github.com/shahal-dev/colocal-website), site for a climate adaptation project
+- [mimic_cli](https://github.com/shahal-dev/mimic_cli), ClusterPyXT without the GUI
 - [JupyterHub for a classroom](https://github.com/shahal-dev/How-To-Run-JupyterHub-In-Ubuntu-Server-for-Classroom-without-making-profile-for-each-student), without making an account for every student
 
 </details>
