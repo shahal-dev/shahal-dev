@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Shahal: radio and optical astronomy, telescopes, night skies. Simulated radio contours of a bent galaxy over an optical star field." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg">
+  <img src="assets/sky-light.svg" alt="Shahal: radio and optical astronomy, telescopes, night skies. Simulated radio contours of a bent galaxy over an optical star field." width="100%">
 </picture>
 
 ```fits
