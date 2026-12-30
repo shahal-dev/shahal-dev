@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Shahal: radio galaxies, telescopes, night skies. Contour map of a simulated bent radio galaxy." width="100%">
+  <img src="assets/header-light.svg" alt="Shahal: radio and optical astronomy, telescopes, night skies. Simulated radio contours of a bent galaxy over an optical star field." width="100%">
 </picture>
 
 ```fits
@@ -9,8 +9,11 @@ OBSERVER= 'Md. Shahadat Hossain Shahal'
 OBSERVAT= 'CASSA, Independent University, Bangladesh'
 OBSTYPE = 'research assistant'
 SITE    = 'Dhaka   '           / too much light pollution
-OBJECT  = 'radio galaxies'     / the bent ones are the best ones
-DATA    = 'FIRST, VLASS, LoTSS, DESI Legacy, WISE, Chandra'
+OBJECT  = 'galaxies'           / the bent ones are the best ones
+RADIO   = 'VLA FIRST, VLASS, LoTSS, TART'
+OPTICAL = 'DESI Legacy, small telescopes, a camera'
+INFRARED= 'WISE    '
+XRAY    = 'Chandra '
 LANG    = 'Python, TypeScript, C/C++, SQL, Bash'
 ML      = 'PyTorch, e2cnn, scikit-learn, XGBoost, OpenCV'
 ASTRO   = 'Astropy, CASA, CIAO'
